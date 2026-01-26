@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Samples</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="container">
+        <div class="track-grid">
+            <article class="track-card" data-src="assets/audio/tootles.mp3">
+                <div class="artwork" style="background:
+                    radial-gradient(circle at 20% 80%, #ff00ff 0%, transparent 30%),
+                    radial-gradient(circle at 80% 20%, #00ffff 0%, transparent 30%),
+                    radial-gradient(circle at 40% 40%, #ffff00 0%, transparent 25%),
+                    radial-gradient(circle at 70% 70%, #ff0066 0%, transparent 35%),
+                    conic-gradient(from 0deg at 50% 50%, #ff0000, #ff8800, #ffff00, #00ff00, #00ffff, #0000ff, #ff00ff, #ff0000);
+                "></div>
+                <button class="play-btn" aria-label="Play track">
+                    <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor">
+                        <polygon points="5,3 19,12 5,21"/>
+                    </svg>
+                    <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor">
+                        <rect x="5" y="3" width="4" height="18"/>
+                        <rect x="15" y="3" width="4" height="18"/>
+                    </svg>
+                </button>
+            </article>
+
+            <article class="track-card" data-src="assets/audio/blueboy.mp3">
+                <div class="artwork" style="background:
+                    radial-gradient(circle at 70% 30%, #ff00ff 0%, transparent 35%),
+                    radial-gradient(circle at 30% 70%, #00ff88 0%, transparent 30%),
+                    radial-gradient(circle at 50% 20%, #ffcc00 0%, transparent 25%),
+                    radial-gradient(circle at 20% 40%, #00ccff 0%, transparent 30%),
+                    conic-gradient(from 90deg at 50% 50%, #ff00ff, #0088ff, #00ffcc, #88ff00, #ffcc00, #ff4400, #ff00ff);
+                "></div>
+                <button class="play-btn" aria-label="Play track">
+                    <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor">
+                        <polygon points="5,3 19,12 5,21"/>
+                    </svg>
+                    <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor">
+                        <rect x="5" y="3" width="4" height="18"/>
+                        <rect x="15" y="3" width="4" height="18"/>
+                    </svg>
+                </button>
+            </article>
+
+            <article class="track-card" data-src="assets/audio/funny_bone.mp3">
+                <div class="artwork" style="background:
+                    radial-gradient(circle at 25% 25%, #ff6600 0%, transparent 30%),
+                    radial-gradient(circle at 75% 75%, #6600ff 0%, transparent 35%),
+                    radial-gradient(circle at 60% 30%, #00ff99 0%, transparent 25%),
+                    radial-gradient(circle at 35% 65%, #ff0099 0%, transparent 30%),
+                    conic-gradient(from 180deg at 50% 50%, #00ffff, #ff00ff, #ffff00, #00ff00, #ff6600, #0066ff, #00ffff);
+                "></div>
+                <button class="play-btn" aria-label="Play track">
+                    <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor">
+                        <polygon points="5,3 19,12 5,21"/>
+                    </svg>
+                    <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor">
+                        <rect x="5" y="3" width="4" height="18"/>
+                        <rect x="15" y="3" width="4" height="18"/>
+                    </svg>
+                </button>
+            </article>
+
+            <article class="track-card" data-src="assets/audio/Haus.mp3">
+                <div class="artwork" style="background:
+                    radial-gradient(circle at 80% 60%, #00ffcc 0%, transparent 30%),
+                    radial-gradient(circle at 20% 30%, #ff3366 0%, transparent 35%),
+                    radial-gradient(circle at 45% 80%, #9933ff 0%, transparent 28%),
+                    radial-gradient(circle at 65% 15%, #ffff00 0%, transparent 25%),
+                    conic-gradient(from 270deg at 50% 50%, #ff3366, #ffcc00, #33ff99, #00ccff, #9933ff, #ff0066, #ff3366);
+                "></div>
+                <button class="play-btn" aria-label="Play track">
+                    <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor">
+                        <polygon points="5,3 19,12 5,21"/>
+                    </svg>
+                    <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor">
+                        <rect x="5" y="3" width="4" height="18"/>
+                        <rect x="15" y="3" width="4" height="18"/>
+                    </svg>
+                </button>
+            </article>
+        </div>
+    </main>
+
+    <audio id="audio-player"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
