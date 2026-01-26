@@ -1,4 +1,4 @@
-# Music Sample Website
+# Chromatic Beats
 
 A simple, static music player with a grid of square artwork tiles.
 
