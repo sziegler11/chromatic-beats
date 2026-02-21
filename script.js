@@ -300,6 +300,11 @@ const numTracks = trackCards.length;
 const cols = Math.ceil(Math.sqrt(numTracks));
 trackGrid.style.setProperty('--grid-cols', cols);
 
+// Staggered fade-in
+trackCards.forEach((card, i) => {
+    card.style.animationDelay = `${i * 0.12}s`;
+});
+
 let currentTrack = null;
 let isPlaying = false;
 
